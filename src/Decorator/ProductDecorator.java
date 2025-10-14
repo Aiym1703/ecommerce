@@ -1,4 +1,6 @@
 package Decorator;
 
-public class ProductDecorator {
+public interface ProductDecorator {
+    double getPrice();
+    String getDescription();
 }
